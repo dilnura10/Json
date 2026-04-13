@@ -1,0 +1,1 @@
+function format() { try { var obj = JSON.parse(document.getElementById('input').value); document.getElementById('result').textContent = JSON.stringify(obj, null, 2); } catch(e) { alert('Xato: ' + e.message); } }
